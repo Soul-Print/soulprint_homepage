@@ -1,0 +1,332 @@
+import type { MaterialKey, MaterialProfile } from "@/types";
+
+export const MATERIAL_PROFILES: Record<MaterialKey, MaterialProfile> = {
+  "glossy-polymer": {
+    key: "glossy-polymer",
+    name: "Glossy Polymer",
+    groupLabel: "High-Sheen Hard Shell",
+    summary:
+      "Mirror-smooth clearcoat over rigid polycarbonate that makes saturated colors and skin tones pop under light.",
+    surfaceFeel: "Sleek, glass-like shine with crisp edge definition",
+    swatchGradient:
+      "linear-gradient(135deg, #B4452F 0%, #D9A441 50%, #FBE3C8 100%)",
+    physics: {
+      color: "#FAF7F2",
+      roughness: 0.14,
+      metalness: 0.05,
+      clearcoat: 1.0,
+      clearcoatRoughness: 0.08,
+      transmission: 0,
+      thickness: 0,
+      ior: 1.5,
+      sheen: 0,
+      sheenRoughness: 0.5,
+      sheenColor: "#ffffff",
+    },
+    specs: [
+      { label: "Base Substrate", value: "Impact-resistant polycarbonate" },
+      { label: "Surface Coating", value: "High-gloss UV-cured clearcoat" },
+      { label: "Grip & Care", value: "Wipe clean with dry microfiber cloth" },
+    ],
+  },
+  "matte-polymer": {
+    key: "matte-polymer",
+    name: "Matte Polymer",
+    groupLabel: "Soft-Touch Anti-Glare",
+    summary:
+      "Velvety micro-textured matte surface engineered to resist fingerprints and soften harsh overhead glare.",
+    surfaceFeel: "Smooth, dry satin touch with zero glare",
+    swatchGradient:
+      "linear-gradient(135deg, #4A433B 0%, #736B61 50%, #A39E93 100%)",
+    physics: {
+      color: "#352F27",
+      roughness: 0.68,
+      metalness: 0.02,
+      clearcoat: 0.04,
+      clearcoatRoughness: 0.65,
+      transmission: 0,
+      thickness: 0,
+      ior: 1.48,
+      sheen: 0.15,
+      sheenRoughness: 0.75,
+      sheenColor: "#D1CBC1",
+    },
+    specs: [
+      { label: "Base Substrate", value: "Shock-absorbing polymer + TPU bumper" },
+      { label: "Surface Coating", value: "Anti-fingerprint matte dispersion" },
+      { label: "Grip & Care", value: "Tactile grip; resists pocket scuffs" },
+    ],
+  },
+  "tempered-glass": {
+    key: "tempered-glass",
+    name: "Tempered Glass",
+    groupLabel: "Optical Glass & Acrylic",
+    summary:
+      "Crystal-clear 9H-grade backing layer that adds optical depth above your photo print with luminous edge refraction.",
+    surfaceFeel: "Cool, ultra-flat optical glass finish",
+    swatchGradient:
+      "linear-gradient(135deg, #1F6F6B 0%, #4A9B97 48%, #D7EBDD 100%)",
+    physics: {
+      color: "#F0F7F6",
+      roughness: 0.05,
+      metalness: 0.0,
+      clearcoat: 1.0,
+      clearcoatRoughness: 0.03,
+      transmission: 0.84,
+      thickness: 0.55,
+      ior: 1.52,
+      sheen: 0,
+      sheenRoughness: 0.2,
+      sheenColor: "#ffffff",
+    },
+    specs: [
+      { label: "Base Substrate", value: "Tempered glass back + TPU edge frame" },
+      { label: "Optical Clarity", value: "High-transmittance clear layer" },
+      {
+        label: "Protection",
+        value: "Scratch-resistant surface",
+      },
+    ],
+  },
+  "glossy-ceramic": {
+    key: "glossy-ceramic",
+    name: "Glossy Ceramic",
+    groupLabel: "Kiln-Glazed Stoneware",
+    summary:
+      "Sublimation-ready polymer-glazed white ceramic delivering rich photographic contrast wrapped cleanly around the mug.",
+    surfaceFeel: "Warm glazed porcelain sheen",
+    swatchGradient:
+      "linear-gradient(135deg, #FAF7F2 0%, #FFFFFF 50%, #EAE5DB 100%)",
+    physics: {
+      color: "#FAF7F2",
+      roughness: 0.1,
+      metalness: 0.02,
+      clearcoat: 1.0,
+      clearcoatRoughness: 0.06,
+      transmission: 0,
+      thickness: 0,
+      ior: 1.54,
+      sheen: 0,
+      sheenRoughness: 0.3,
+      sheenColor: "#ffffff",
+    },
+    specs: [
+      { label: "Base Substrate", value: "AAA-grade sublimation ceramic" },
+      { label: "Print Method", value: "360-wrap heat dye-sublimation" },
+      {
+        label: "Care",
+        value: "Hand-wash recommended for lasting vibrancy",
+      },
+    ],
+  },
+  "matte-ceramic": {
+    key: "matte-ceramic",
+    name: "Magic Heat-Reveal Ceramic",
+    groupLabel: "Thermochromic Reveal Coat",
+    summary:
+      "Stealth matte dark glaze at room temperature that turns translucent when hot tea or coffee is poured in, unveiling your photo.",
+    surfaceFeel: "Silky matte dark exterior until warmed",
+    swatchGradient:
+      "linear-gradient(135deg, #1F1B16 0%, #4A433B 55%, #D9A441 100%)",
+    physics: {
+      color: "#2B2620",
+      roughness: 0.55,
+      metalness: 0.05,
+      clearcoat: 0.25,
+      clearcoatRoughness: 0.45,
+      transmission: 0,
+      thickness: 0,
+      ior: 1.5,
+      sheen: 0.2,
+      sheenRoughness: 0.6,
+      sheenColor: "#D9A441",
+    },
+    specs: [
+      { label: "Base Substrate", value: "Ceramic with thermochromic coating" },
+      { label: "Reveal Trigger", value: "Hot beverage pours (> ~45°C)" },
+      {
+        label: "Care",
+        value: "Gentle hand-wash only; avoid abrasive scrubbers",
+      },
+    ],
+  },
+  "clear-acrylic": {
+    key: "clear-acrylic",
+    name: "Cast Clear Acrylic",
+    groupLabel: "Diamond-Cut Optical Polymer",
+    summary:
+      "Thick laser-cut optical acrylic with polished edges that catches ambient light like crystal without shatter risk.",
+    surfaceFeel: "Smooth, crystal-clear edge refraction",
+    swatchGradient:
+      "linear-gradient(135deg, #1F6F6B 0%, #4A9B97 50%, #E6F4F1 100%)",
+    physics: {
+      color: "#EDF8F7",
+      roughness: 0.08,
+      metalness: 0.0,
+      clearcoat: 0.95,
+      clearcoatRoughness: 0.05,
+      transmission: 0.88,
+      thickness: 0.7,
+      ior: 1.49,
+      sheen: 0,
+      sheenRoughness: 0.2,
+      sheenColor: "#ffffff",
+    },
+    specs: [
+      { label: "Base Substrate", value: "Optical-grade cast acrylic sheet" },
+      { label: "Edge Finish", value: "Precision laser-polished bevel" },
+      { label: "Print Method", value: "High-DPI UV flatbed reverse print" },
+    ],
+  },
+  "brushed-metal": {
+    key: "brushed-metal",
+    name: "Brushed Stainless & Alloy",
+    groupLabel: "Anisotropic Metallic Finish",
+    summary:
+      "Fine directional metal grain with crisp specular highlights for insulated bottles, sleek keychains, and keepsake plaques.",
+    surfaceFeel: "Cool, finely brushed metallic grain",
+    swatchGradient:
+      "linear-gradient(135deg, #736B61 0%, #CBD5E1 50%, #94A3B8 100%)",
+    physics: {
+      color: "#CBD5E1",
+      roughness: 0.26,
+      metalness: 0.92,
+      clearcoat: 0.22,
+      clearcoatRoughness: 0.24,
+      transmission: 0,
+      thickness: 0,
+      ior: 2.2,
+      sheen: 0,
+      sheenRoughness: 0.4,
+      sheenColor: "#ffffff",
+    },
+    specs: [
+      { label: "Base Substrate", value: "Stainless steel / anodized metal alloy" },
+      { label: "Print Method", value: "Sublimation coating or rotary UV print" },
+      { label: "Care", value: "Hand-wash bottle; avoid soaking wood/metal trim" },
+    ],
+  },
+  "natural-wood": {
+    key: "natural-wood",
+    name: "Natural Wood Grain",
+    groupLabel: "Warm Matte Timber & MDF",
+    summary:
+      "Warm organic wood-toned frames and engraved keepsake blanks sealed with a protective satin lacquer.",
+    surfaceFeel: "Warm natural grain with subtle satin seal",
+    swatchGradient:
+      "linear-gradient(135deg, #6B3E26 0%, #9A6B41 50%, #C49A6C 100%)",
+    physics: {
+      color: "#8B5A2B",
+      roughness: 0.72,
+      metalness: 0.0,
+      clearcoat: 0.12,
+      clearcoatRoughness: 0.55,
+      transmission: 0,
+      thickness: 0,
+      ior: 1.45,
+      sheen: 0.1,
+      sheenRoughness: 0.8,
+      sheenColor: "#D9A441",
+    },
+    specs: [
+      { label: "Base Substrate", value: "Engineered hardwood / seasoned wood" },
+      { label: "Finish", value: "Protective matte-satin wood seal" },
+      { label: "Care", value: "Dust dry; keep away from prolonged moisture" },
+    ],
+  },
+  "soft-fabric": {
+    key: "soft-fabric",
+    name: "Combed Cotton & Dry-Fit",
+    groupLabel: "Breathable Apparel Weave",
+    summary:
+      "Soft breathable apparel weaves tuned for crisp photographic inks that flex naturally without cracking.",
+    surfaceFeel: "Soft, breathable textile drape",
+    swatchGradient:
+      "linear-gradient(135deg, #4E73DF 0%, #6366F1 50%, #C7D2FE 100%)",
+    physics: {
+      color: "#FAF7F2",
+      roughness: 0.9,
+      metalness: 0.0,
+      clearcoat: 0,
+      clearcoatRoughness: 1.0,
+      transmission: 0,
+      thickness: 0,
+      ior: 1.35,
+      sheen: 0.75,
+      sheenRoughness: 0.82,
+      sheenColor: "#FFFFFF",
+    },
+    specs: [
+      { label: "Base Substrate", value: "100% combed cotton or poly dry-fit" },
+      { label: "Print Method", value: "DTF / Sublimation apparel transfer" },
+      { label: "Wash Care", value: "Cold wash inside-out; do not iron print" },
+    ],
+  },
+  "plush-fleece": {
+    key: "plush-fleece",
+    name: "Plush Faux-Fur & Fleece",
+    groupLabel: "Ultra-Soft Velveteen Pile",
+    summary:
+      "Cloud-soft velvety plush fibers paired with a crisp printable mini-tee for huggable milestone gifts.",
+    surfaceFeel: "Warm, velvety short-pile plush",
+    swatchGradient:
+      "linear-gradient(135deg, #B5763A 0%, #D4A373 50%, #FBE3C8 100%)",
+    physics: {
+      color: "#C88D55",
+      roughness: 0.94,
+      metalness: 0.0,
+      clearcoat: 0,
+      clearcoatRoughness: 1.0,
+      transmission: 0,
+      thickness: 0,
+      ior: 1.32,
+      sheen: 0.95,
+      sheenRoughness: 0.72,
+      sheenColor: "#FDF0D5",
+    },
+    specs: [
+      { label: "Base Substrate", value: "Soft-touch polyester plush + polyfill" },
+      { label: "Print Surface", value: "Removable printable cotton-poly mini tee" },
+      { label: "Care", value: "Spot clean plush; gentle wash mini tee" },
+    ],
+  },
+  "satin-velvet": {
+    key: "satin-velvet",
+    name: "Satin, Velvet & Sequin",
+    groupLabel: "Luminous Cushion Textiles",
+    summary:
+      "Lustrous satin and plush velvet cushion covers—plus reversible magic sequin weaves that reveal your photo with a swipe.",
+    surfaceFeel: "Silky sheen or reversible tactile sequins",
+    swatchGradient:
+      "linear-gradient(135deg, #B4452F 0%, #D9A441 50%, #F9D5D3 100%)",
+    physics: {
+      color: "#FAF7F2",
+      roughness: 0.58,
+      metalness: 0.08,
+      clearcoat: 0.15,
+      clearcoatRoughness: 0.45,
+      transmission: 0,
+      thickness: 0,
+      ior: 1.4,
+      sheen: 1.0,
+      sheenRoughness: 0.42,
+      sheenColor: "#F9D5D3",
+    },
+    specs: [
+      { label: "Base Substrate", value: "Satin weave / micro-velvet / sequin panel" },
+      { label: "Print Method", value: "Edge-to-edge heat dye-sublimation" },
+      { label: "Closure", value: "Concealed zipper with plush cushion filler" },
+    ],
+  },
+} as const;
+
+export const EXPLORER_MATERIAL_ORDER: readonly MaterialKey[] = [
+  "glossy-ceramic",
+  "matte-polymer",
+  "tempered-glass",
+  "brushed-metal",
+  "satin-velvet",
+  "plush-fleece",
+  "clear-acrylic",
+  "natural-wood",
+] as const;
